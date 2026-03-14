@@ -1,0 +1,21 @@
+{
+  "patterns": {
+    "skill_acquisition_workflow": {
+      "id": "pat-2026-03-12-001",
+      "name": "技能学习工作流",
+      "source": "implementation_review",
+      "confidence": 0.9,
+      "applications": 1,
+      "created": "2026-03-12",
+      "category": "skill-management",
+      "problem": "安装新技能后没有系统性地学习技能内容",
+      "solution": "安装技能后应该阅读 SKILL.md 和 references 目录，系统掌握技能用法",
+      "quality_rules": [
+        "安装技能后立即阅读 SKILL.md",
+        "查看 references 目录获取详细文档",
+        "向用户总结技能核心功能"
+      ],
+      "target_skills": ["skill-management"]
+    }
+  }
+}

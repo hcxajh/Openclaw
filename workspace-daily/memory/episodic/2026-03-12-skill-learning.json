@@ -1,0 +1,30 @@
+{
+  "id": "ep-2026-03-12-skill-learning",
+  "timestamp": "2026-03-12T02:00:00Z",
+  "skill": "skill-management",
+  "situation": "用户安装 fanqie-masterclass 技能后，要求我深度学习",
+  "outcome": "success",
+  "what_went_well": [
+    "成功切换模型到 MiniMax-M2.5-highspeed",
+    "自动化测试修复了 headless=False 和 button 选择器",
+    "深度学习了 fanqie-masterclass 完整内容",
+    "规划了 fanqie-publish 技能"
+  ],
+  "what_went_wrong": [
+    "superpowers 技能误操作（已安装却重新配置）"
+  ],
+  "root_cause": "没有先确认技能是否已安装",
+  "solution": "修改配置前先检查现状",
+  "lesson": "技能安装后要系统学习，包括 SKILL.md 和 references 目录",
+  "user_feedback": {
+    "rating": 8,
+    "comments": "深度学习好啊"
+  },
+  "knowledge_gained": [
+    "四大标题公式：疯批逻辑法、偷家战术法、极致不对等法、降维打击法",
+    "四大导语模板：生死抉择式、荒谬索取式、极致羞辱式、规则怪谈式",
+    "八步爆文法：主人公→目标→障碍→行动→结果→转折→高潮→结局",
+    "去AI味三刀流：斩断逻辑链、粉碎形容词、改AI式结尾"
+  ],
+  "related_patterns": ["skill_acquisition_workflow", "verify_before_configure"]
+}

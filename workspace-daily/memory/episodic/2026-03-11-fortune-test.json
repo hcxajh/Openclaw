@@ -1,0 +1,27 @@
+{
+  "id": "ep-2026-03-11-fortune-test",
+  "timestamp": "2026-03-11T19:44:00Z",
+  "skill": "test_automation",
+  "situation": "运行算命应用的自动化测试脚本 test_fortune.py",
+  "outcome": "partial",
+  "what_went_well": [
+    "成功运行 Playwright 自动化测试",
+    "测试了11个页面，10个通过",
+    "发现了 headless 模式的问题并修复"
+  ],
+  "what_went_wrong": [
+    "每日运势测试失败：下拉选项点击超时",
+    "测试脚本使用 click() 点击 option 元素失败"
+  ],
+  "root_cause": "选择器问题：直接点击 <select> 的 <option> 子元素会失败，因为 option 元素在未展开时不可见",
+  "solution": "使用 page.selectOption() 方法代替 click() 来选择下拉框选项",
+  "lesson": "Playwright 中处理 <select> 下拉框应该用 selectOption() 而不是 click()",
+  "user_feedback": {
+    "rating": 8,
+    "comments": "能看到浏览器挺好的，我喜欢这样"
+  },
+  "related_patterns": [
+    "playwright_dropdown_selection",
+    "headless_mode_preference"
+  ]
+}

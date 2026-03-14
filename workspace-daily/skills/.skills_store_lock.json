@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-browser-core": {
+      "name": "Agent Browser Core",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=agent-browser-core",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "video-pipeline-bundle": {
+      "name": "Video Pipeline Bundle",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=video-pipeline-bundle",
+      "source": "skillhub",
+      "version": "1.0.2"
+    },
+    "fanqie-masterclass": {
+      "name": "fanqie-masterclass",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=fanqie-masterclass",
+      "source": "skillhub",
+      "version": "1.0.1"
+    }
+  }
+}

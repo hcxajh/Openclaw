@@ -1,0 +1,25 @@
+{
+  "id": "ep-2026-03-11-skill-misconfig",
+  "timestamp": "2026-03-11T20:50:00Z",
+  "skill": "skill-management",
+  "situation": "用户要求安装 superpowers 技能，我尝试修改配置和创建软链接",
+  "outcome": "failure",
+  "what_went_well": [
+    "成功运行自动化测试并发现 headless 问题",
+    "快速修复了测试脚本的 button 选择器"
+  ],
+  "what_went_wrong": [
+    "superpowers 技能目录早已存在，但没有先检查",
+    "盲目修改 openclaw.json 配置",
+    "创建了不必要的软链接",
+    "被用户批评添乱"
+  ],
+  "root_cause": "没有遵循'先确认再动手'的原则，用户说安装就直接去安装，没验证是否已存在",
+  "solution": "修改任何配置前先用 ls/确认状态",
+  "lesson": "用户说'帮我装个技能'不一定是真的没装，要先检查现状",
+  "user_feedback": {
+    "rating": 3,
+    "comments": "你这是添乱"
+  },
+  "related_patterns": ["verify_before_configure"]
+}

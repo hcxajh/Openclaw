@@ -1,0 +1,58 @@
+{
+  "episode_id": "ep-2026-03-10-002",
+  "timestamp": "2026-03-10T20:00:00+08:00",
+  "title": "PDF 生成工具选择错误 - reportlab vs WeasyPrint",
+  "category": "document_generation_best_practice",
+  "confidence": 0.95,
+  
+  "situation": {
+    "user_request": "创作小说并生成带封面的 PDF",
+    "my_first_attempt": {
+      "tool": "reportlab + Python",
+      "problem": "中文字体编码问题 → 显示黑方块",
+      "symptoms": ["中文乱码", "只显示 2 行", "排版错乱"],
+      "root_cause": "Python reportlab 库对中文字体支持不完善，需要额外配置"
+    }
+  },
+  
+  "discovered_solution": {
+    "correct_tool": "WeasyPrint (HTML → PDF)",
+    "why_better": [
+      "完美支持 UTF-8 和中文（CSS font-family 栈）",
+      "所见即所得的 HTML+CSS 排版",
+      "封面图片简单插入 (<img> 标签)",
+      "@page 规则控制页边距、分页",
+      "上手难度低（HTML 基础即可）"
+    ],
+    "workflow": {
+      "step1": "创建 UTF-8 HTML 文件 + CSS 样式（中文字体栈）",
+      "step2": "用 <img> 插入封面图，page-break-after: always 分离页面",
+      "step3": "运行 weasyprint input.html output.pdf",
+      "step4": "Telegram 发送用 sendDocument（避免压缩）"
+    }
+  },
+  
+  "generalization": {
+    "apply_to": [
+      "所有中文 PDF 生成任务",
+      "包含图片和排版的文档需求",
+      "书籍、报告、手册类内容输出"
+    ],
+    "avoid_again": [
+      "reportlab（除非明确需要编程控制）",
+      "纯 Python PDF 库处理中文字体"
+    ]
+  },
+  
+  "actions_completed": [
+    "重新生成小说 PDF（成功，652KB）",
+    "记录最佳实践到 memory/2026-03-10.md",
+    "用户确认 PDF 显示正常"
+  ],
+  
+  "future_triggers": [
+    "用户要求生成任何中文 PDF",
+    "包含封面和排版的书籍需求",
+    "HTML/Markdown 转 PDF 场景"
+  ]
+}
